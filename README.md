@@ -43,6 +43,7 @@ This repository contains my LeetCode solutions.
 | [1234-number-of-paths-with-max-score](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1234-number-of-paths-with-max-score) |
 | [1240-stone-game-ii](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1240-stone-game-ii) |
 | [1256-rank-transform-of-an-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1256-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1487-cinema-seat-allocation](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1487-cinema-seat-allocation) |
 | [1522-stone-game-iii](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1522-stone-game-iii) |
@@ -87,6 +88,7 @@ This repository contains my LeetCode solutions.
 | [0940-fruit-into-baskets](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0940-fruit-into-baskets) |
 | [1256-rank-transform-of-an-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1256-rank-transform-of-an-array) |
 | [1297-maximum-number-of-balloons](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1297-maximum-number-of-balloons) |
+| [1357-apply-discount-every-n-orders](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1487-cinema-seat-allocation](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1487-cinema-seat-allocation) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -364,6 +366,7 @@ This repository contains my LeetCode solutions.
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0225-implement-stack-using-queues) |
+| [1357-apply-discount-every-n-orders](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Queue
 |  |
 | ------- |
