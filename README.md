@@ -24,6 +24,7 @@ This repository contains my LeetCode solutions.
 | [0088-merge-sorted-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/0139-word-break) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0189-rotate-array) |
@@ -81,6 +82,7 @@ This repository contains my LeetCode solutions.
 | [0001-two-sum](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0041-first-missing-positive](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0041-first-missing-positive) |
+| [0139-word-break](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0217-contains-duplicate) |
@@ -142,6 +144,7 @@ This repository contains my LeetCode solutions.
 | [0032-longest-valid-parentheses](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0067-add-binary](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0067-add-binary) |
 | [0125-valid-palindrome](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0125-valid-palindrome) |
+| [0139-word-break](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/0139-word-break) |
 | [0257-binary-tree-paths](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [0344-reverse-string](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
@@ -319,6 +322,7 @@ This repository contains my LeetCode solutions.
 | [0022-generate-parentheses](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0118-pascals-triangle](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0118-pascals-triangle) |
+| [0139-word-break](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0198-house-robber) |
 | [0486-predict-the-winner](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0486-predict-the-winner) |
 | [0678-valid-parenthesis-string](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
@@ -407,6 +411,7 @@ This repository contains my LeetCode solutions.
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/0139-word-break) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -520,4 +525,12 @@ This repository contains my LeetCode solutions.
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/0496-next-greater-element-i) |
+## Memoization
+|  |
+| ------- |
+| [0139-word-break](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/0139-word-break) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
