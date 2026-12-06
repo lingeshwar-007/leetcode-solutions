@@ -55,6 +55,7 @@ This repository contains my LeetCode solutions.
 | [1833-find-the-highest-altitude](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1833-find-the-highest-altitude) |
 | [1878-check-if-array-is-sorted-and-rotated](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1878-check-if-array-is-sorted-and-rotated) |
 | [1956-maximum-element-after-decreasing-and-rearranging](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1956-maximum-element-after-decreasing-and-rearranging) |
+| [2097-valid-arrangement-of-pairs](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2099-number-of-strings-that-appear-as-substrings-in-word) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2231-find-first-palindromic-string-in-the-array) |
 | [2411-spiral-matrix-iv](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2411-spiral-matrix-iv) |
@@ -367,6 +368,7 @@ This repository contains my LeetCode solutions.
 | [0145-binary-tree-postorder-traversal](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0145-binary-tree-postorder-traversal) |
 | [0257-binary-tree-paths](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0257-binary-tree-paths) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3561-remove-methods-from-project](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3561-remove-methods-from-project) |
 ## Binary Tree
 |  |
@@ -440,6 +442,7 @@ This repository contains my LeetCode solutions.
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [2097-valid-arrangement-of-pairs](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 | [3558-find-a-safe-walk-through-a-grid](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3558-find-a-safe-walk-through-a-grid) |
 | [3561-remove-methods-from-project](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3561-remove-methods-from-project) |
 | [3838-path-existence-queries-in-a-graph-i](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3838-path-existence-queries-in-a-graph-i) |
@@ -536,4 +539,16 @@ This repository contains my LeetCode solutions.
 |  |
 | ------- |
 | [0139-word-break](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/0139-word-break) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
