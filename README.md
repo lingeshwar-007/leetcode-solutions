@@ -59,6 +59,7 @@ This repository contains my LeetCode solutions.
 | [2099-number-of-strings-that-appear-as-substrings-in-word](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2099-number-of-strings-that-appear-as-substrings-in-word) |
 | [2231-find-first-palindromic-string-in-the-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2231-find-first-palindromic-string-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2411-spiral-matrix-iv](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2411-spiral-matrix-iv) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
@@ -99,6 +100,7 @@ This repository contains my LeetCode solutions.
 | [1357-apply-discount-every-n-orders](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1487-cinema-seat-allocation](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1487-cinema-seat-allocation) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
+| [2295-replace-elements-in-an-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2301-match-substring-after-replacement) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3225-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3225-length-of-longest-subarray-with-at-most-k-frequency) |
@@ -409,6 +411,7 @@ This repository contains my LeetCode solutions.
 | [0566-reshape-the-matrix](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0566-reshape-the-matrix) |
 | [0874-backspace-string-compare](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0874-backspace-string-compare) |
 | [0898-transpose-matrix](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/0898-transpose-matrix) |
+| [2295-replace-elements-in-an-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [2411-spiral-matrix-iv](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2411-spiral-matrix-iv) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [3360-stone-removal-game](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3360-stone-removal-game) |
