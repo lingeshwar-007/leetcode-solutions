@@ -69,6 +69,7 @@ This repository contains my LeetCode solutions.
 | [3225-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3225-length-of-longest-subarray-with-at-most-k-frequency) |
 | [3236-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3236-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3347-distribute-elements-into-two-arrays-i) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3558-find-a-safe-walk-through-a-grid](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3558-find-a-safe-walk-through-a-grid) |
 | [3705-find-the-largest-almost-missing-integer](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3705-find-the-largest-almost-missing-integer) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -298,6 +299,7 @@ This repository contains my LeetCode solutions.
 | [1603-running-sum-of-1d-array](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1603-running-sum-of-1d-array) |
 | [1833-find-the-highest-altitude](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1833-find-the-highest-altitude) |
 | [2256-minimum-average-difference](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/2256-minimum-average-difference) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3962-number-of-zigzag-arrays-i](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3962-number-of-zigzag-arrays-i) |
 | [4136-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/4136-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [4284-smallest-stable-index-i](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/4284-smallest-stable-index-i) |
@@ -348,6 +350,7 @@ This repository contains my LeetCode solutions.
 | [1234-number-of-paths-with-max-score](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1234-number-of-paths-with-max-score) |
 | [1240-stone-game-ii](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1240-stone-game-ii) |
 | [1522-stone-game-iii](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/1522-stone-game-iii) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3584-find-the-lexicographically-smallest-valid-sequence](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3584-find-the-lexicographically-smallest-valid-sequence) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3962-number-of-zigzag-arrays-i](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/3962-number-of-zigzag-arrays-i) |
@@ -568,4 +571,8 @@ This repository contains my LeetCode solutions.
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/anbazhaganlingesh-byte/leetcode-solutions/tree/master/2097-valid-arrangement-of-pairs) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/lingeshwar-007/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
